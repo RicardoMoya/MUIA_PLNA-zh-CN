@@ -53,7 +53,7 @@ cd MUIA_PLNA-zh-CN
 
 ```powershell
 uv venv .venv --python 3.11
-.\.venv\Scripts\Activate.ps1
+.\.venv\Scripts\activate
 uv pip install -r requirements.txt
 ```
 
@@ -72,7 +72,7 @@ uv pip install -r requirements.txt
 ```bash
 python -m spacy download zh_core_web_sm
 python -m spacy download en_core_web_sm
-python -m spacy download es_core_web_sm
+python -m spacy download es_core_news_sm
 ```
 
 ### 2. 注册 Jupyter 内核
