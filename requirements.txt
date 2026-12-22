@@ -1,0 +1,29 @@
+beautifulsoup4>=4.12
+click>=8.0
+emoji>=2.0
+gensim>=4.3
+ipykernel>=6.0
+langchain==1.2.6
+langchain-community
+langchain-google-genai
+langchain-huggingface
+sentence-transformers
+langchain-text-splitters
+langchain_tavily
+pypdf
+matplotlib>=3.8
+notebook>=7.0
+numpy>=1.26
+pandas>=2.1
+pydantic
+pyLDAvis>=3.4
+requests>=2.31
+scikit-learn>=1.4
+seaborn>=0.13
+setuptools<81
+sentencepiece>=0.2.3; sys_platform == "win32"
+spacy>=3.7,<4.0
+tensorflow>=2.16
+tensorflow-hub>=0.16
+tensorflow-text>=2.16; sys_platform == "linux"
+transformers>=4.40,<5.0
